@@ -1,0 +1,10 @@
+{
+  "name": "studenthelper-root",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start-dev.mjs",
+    "dev": "node start-dev.mjs"
+  }
+}
